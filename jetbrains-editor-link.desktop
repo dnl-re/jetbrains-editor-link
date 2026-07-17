@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=JetBrains Editor Link Handler
+Comment=Opens editorurl:// links (used by React DevTools "Open in Editor") in the running JetBrains IDE
+Exec=/home/daw/root/own_projects/jetbrains-editor-link/open-in-idea.sh %u
+Type=Application
+Terminal=false
+NoDisplay=true
+MimeType=x-scheme-handler/editorurl;
